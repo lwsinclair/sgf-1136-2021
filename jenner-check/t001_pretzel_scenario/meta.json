@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_pretzel_scenario",
+  "source_file": "pretzel-scenario-analysis/code/MyJob Scoring Code.sas",
+  "source_blob_sha": "",
+  "source_commit": "c6db95e",
+  "tier": "real_data",
+  "notes": "Pretzel what-if scenario analysis from SGF 2021 paper. Original uses Viya CAS and Job Execution Service with PROC ARIMA; this bundle extracts the core scenario logic (DATA step, PROC MEANS, PROC PRINT) with inline sample data matching the pretzel_forecast.csv baseline structure. Macro variables price/cost simulate Viya job parameters."
+}

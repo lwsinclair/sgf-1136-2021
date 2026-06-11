@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-11T23:16:23.176785+00:00",
+  "_captured_run_id": "r_019eb8f8a5d47363b70ba6e490b332d9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sales_data (20 rows, 4 columns).",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

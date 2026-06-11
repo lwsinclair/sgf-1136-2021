@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_residual_car",
+  "source_file": "residual-car-analysis/code/MyDDCJob.sas",
+  "source_blob_sha": "",
+  "source_commit": "c6db95e",
+  "tier": "real_data",
+  "notes": "Residual car value analysis from SGF 2021 paper. Original uses Viya CAS and Data-Driven Content (DDC) object; this bundle extracts the PROC MEANS aggregation and SQL summary logic, running on the repo's bundled sales_data_simple.csv (1941 vehicle sales records). GR_VR groups are vehicle model groups."
+}
